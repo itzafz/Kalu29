@@ -4,7 +4,7 @@ from telegram.ext import Application, CommandHandler, ContextTypes, CallbackQuer
 from pymongo import MongoClient
 
 # ==== CONFIG ====
-BOT_TOKEN = "8302954081:AAENoykzJDwQejv7kSYZ1FnzgaGejU5jvxs"
+BOT_TOKEN = "8531013019:AAFLp7NWD_iX0p-sblM9GIwPx7OLHsqZVNM"
 MONGO_URI = "mongodb+srv://TRUSTLYTRANSACTIONBOT:TRUSTLYTRANSACTIONBOT@cluster0.t60mxb7.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
 OWNER_IDS = [8009256753]  
 
